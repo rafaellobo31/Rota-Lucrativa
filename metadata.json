@@ -1,0 +1,6 @@
+{
+  "name": "Roda Lucrativa",
+  "description": "Controle de gastos e lucratividade inteligente para motoristas de aplicativo (Uber, 99 e outros). Auto-detecta corridas, calcula o lucro real quilômetro por quilômetro e exporta relatórios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
